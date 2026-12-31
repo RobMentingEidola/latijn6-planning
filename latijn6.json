@@ -1,0 +1,491 @@
+{
+ "title": "6 Latijn",
+ "subtitle": "Latijn klas 6 — examenjaar 2026–2027",
+ "rooster": "Maandag 1 les · Donderdag 2 lessen · Vrijdag 1 les",
+ "blocks": [
+  {
+   "nr": 1,
+   "title": "Blok 1 · Pro Archia Poeta",
+   "period": "September – week 45",
+   "theme": "Het belang van literatuur, cultuur, burgerrecht en humanitas",
+   "done": true
+  },
+  {
+   "nr": 2,
+   "title": "Blok 2 · In Catilinam I",
+   "period": "November – december",
+   "theme": "Staatsgevaar, crisisbeheersing en retorische aanval",
+   "done": true
+  },
+  {
+   "nr": 3,
+   "title": "Blok 2B · Slot In Catilinam I",
+   "period": "Januari",
+   "theme": "Personificatie van het vaderland (Patria)",
+   "done": false
+  },
+  {
+   "nr": 4,
+   "title": "Blok 3 · In Pisonem",
+   "period": "Januari – midden februari",
+   "theme": "Politieke invectieve, persoonlijke vete en ballingschap",
+   "done": false
+  },
+  {
+   "nr": 5,
+   "title": "Blok 4 · De Oratore",
+   "period": "Midden februari – eind maart",
+   "theme": "De ideale redenaar en de theorie van welsprekendheid",
+   "done": false
+  },
+  {
+   "nr": 6,
+   "title": "Blok 5 · Examentraining",
+   "period": "April – mei",
+   "theme": "Examentraining & synthese",
+   "done": false
+  }
+ ],
+ "weeks": [
+  {
+   "wk": 36,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "Introductie, leermiddelen & syllabus"
+    },
+    {
+     "dag": "Do",
+     "text": "Cursus honorum escaperoom"
+    },
+    {
+     "dag": "Do",
+     "text": "Cursus honorum escaperoom"
+    },
+    {
+     "dag": "Vr",
+     "text": "Narratio (§ 4: Archias' jeugd & talent)"
+    }
+   ]
+  },
+  {
+   "wk": 37,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Narratio vervolg: § 4 (bespreking), § 5a & § 5b (Magna Graecia, consuls & Luculli) en § 6 (populariteit nobilitas)"
+    }
+   ]
+  },
+  {
+   "wk": 38,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Retrieval Practice: Cicero & Cursus Honorum | § 7 & § 8 (Lex Plautia Papiria, getuigenis Lucullus) | Confirmatio (§ 12–14: nut en troost van literatuur)"
+    }
+   ]
+  },
+  {
+   "wk": 39,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Lesuitval (ma + do): zelfstandig via video's § 14 (2e helft) & § 15 | Vr: § 16 tweede helft (literatuur altijd en overal)"
+    }
+   ]
+  },
+  {
+   "wk": 40,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 17 (Roscius als getuige)"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 18–19 (improvisatie & populariteit; dichters als goddelijk)"
+    },
+    {
+     "dag": "Vr",
+     "text": "Samenvatting § 20–26 (Nederlands; LessonUp) + deel van § 26 als vertaaltraining"
+    }
+   ]
+  },
+  {
+   "wk": 41,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Lesuitval (ma + do les 2): Do: § 26 en § 27 | Vr: § 28 (Cicero's eigen ghostwriter)"
+    }
+   ]
+  },
+  {
+   "wk": 42,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Do",
+     "text": "§ 29 via LessonUp en video's"
+    },
+    {
+     "dag": "Vr",
+     "text": "§ 30 deel 1 en deel 2 via video's"
+    }
+   ]
+  },
+  {
+   "wk": 44,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Romereis (geen lessen)"
+    }
+   ]
+  },
+  {
+   "wk": 45,
+   "block": 1,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 29 (LessonUp)"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 30 deel 1"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 30 deel 2 + § 31–32 in Nederlandse vertaling → Pro Archia afgerond"
+    }
+   ]
+  },
+  {
+   "wk": 45,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Vr",
+     "text": "Start blok 2: vertaaltraining opening In Catilinam I (§ 1–2, p. 64) met LessonUp | keuze: zelfstandig de LessonUp tot en met dia 28, of samen lezen met de LessonUp als steun"
+    }
+   ]
+  },
+  {
+   "wk": 46,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 1–2 (opening, vraagstructuur, anafoor)"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 2 afronden + § 3–4 samengevat"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 5 (apostrofe)"
+    },
+    {
+     "dag": "Vr",
+     "text": "§ 6 + indeling van de redevoering"
+    }
+   ]
+  },
+  {
+   "wk": 47,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 9 eerste deel (vertaaltraining)"
+    },
+    {
+     "dag": "Toets",
+     "text": "Toets ongelezen tekst / proefvertaling, beide lesuren"
+    },
+    {
+     "dag": "Vr",
+     "text": "Bespreking van de toets, of § 9 tweede deel met blooket"
+    }
+   ]
+  },
+  {
+   "wk": 48,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 9 tweede deel"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 10"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 11"
+    },
+    {
+     "dag": "Vr",
+     "text": "§ 12"
+    }
+   ]
+  },
+  {
+   "wk": 49,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 13 (argumentatio: bevel tot vertrek)"
+    },
+    {
+     "dag": "Do",
+     "text": "Herhaling gelezen stof op verzoek van leerlingen"
+    },
+    {
+     "dag": "Do",
+     "text": "Herhaling gelezen stof op verzoek van leerlingen"
+    },
+    {
+     "dag": "Vr",
+     "text": "Herhaling gelezen stof: klassikaal een tekst uit Pro Archia of In Catilinam"
+    }
+   ]
+  },
+  {
+   "wk": 50,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "Herhaling gelezen stof op verzoek van leerlingen (laatste les voor de toetsweek)"
+    },
+    {
+     "dag": "Les",
+     "text": "Do + do + vr: voorbereiding toetsweek"
+    }
+   ]
+  },
+  {
+   "wk": 51,
+   "block": 2,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets gelezen tekst SE 1 — Pro Archia Poeta + In Catilinam I § 1–13"
+    }
+   ]
+  },
+  {
+   "wk": 1,
+   "block": 3,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 27–29 (personificatie van het vaderland / Patria)"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 27–29 afronden"
+    },
+    {
+     "dag": "Do",
+     "text": "Synthese Catilinario's"
+    },
+    {
+     "dag": "Vr",
+     "text": "Vergelijking met Pro Archia → In Catilinam I afgerond"
+    }
+   ]
+  },
+  {
+   "wk": 2,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Ballingschap, Clodius en Piso | Start aanval (§ 1–3)"
+    }
+   ]
+  },
+  {
+   "wk": 3,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Piso's consulaat vergeleken met dat van Cicero (§ 14–17)"
+    }
+   ]
+  },
+  {
+   "wk": 4,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets ongelezen tekst (in de les; geen vaste stof)"
+    },
+    {
+     "dag": "Les",
+     "text": "Piso als 'filosoof' / verkeerd Epicurisme (§ 68–71)"
+    }
+   ]
+  },
+  {
+   "wk": 5,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Piso's kritiek op Cicero's poëzie (\"Cedant arma togae\") (§ 72–75)"
+    }
+   ]
+  },
+  {
+   "wk": 6,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Afronding Tekst 3 & analyse politieke stijl"
+    }
+   ]
+  },
+  {
+   "wk": 7,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Dialoogvorm: Crassus & Antonius (Boek I § 137–140)"
+    }
+   ]
+  },
+  {
+   "wk": 9,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "De 5 taken van de redenaar (§ 141–145)"
+    }
+   ]
+  },
+  {
+   "wk": 10,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Brede algemene ontwikkeling (humanitas) vs. trucjes (§ 146–150)"
+    }
+   ]
+  },
+  {
+   "wk": 11,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets achtergronden (in de les)"
+    },
+    {
+     "dag": "Les",
+     "text": "Theorie gekoppeld aan de praktijk (§ 151–159)"
+    }
+   ]
+  },
+  {
+   "wk": 12,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Volledige afronding pensum (100%) & voorbereiding toetsweek"
+    }
+   ]
+  },
+  {
+   "wk": 13,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Volledige afronding pensum (100%) & voorbereiding toetsweek"
+    }
+   ]
+  },
+  {
+   "wk": 14,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Oefenen met authentieke CE-examens en vertaalopgaven"
+    }
+   ]
+  },
+  {
+   "wk": 15,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Oefenen met authentieke CE-examens en vertaalopgaven"
+    }
+   ]
+  },
+  {
+   "wk": 16,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Overzicht retorische stijlfiguren, syntaxis & cultuurhistorische context"
+    }
+   ]
+  },
+  {
+   "wk": 17,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Proefexamen onder examentijd en laatste puntjes op de i"
+    }
+   ]
+  },
+  {
+   "wk": 18,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Proefexamen onder examentijd en laatste puntjes op de i"
+    }
+   ]
+  },
+  {
+   "wk": 20,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets gelezen tekst SE 2"
+    }
+   ]
+  }
+ ]
+}
