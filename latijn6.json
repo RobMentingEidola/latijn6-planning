@@ -48,6 +48,206 @@
  ],
  "weeks": [
   {
+   "wk": 1,
+   "block": 3,
+   "items": [
+    {
+     "dag": "Ma",
+     "text": "§ 27–29 (personificatie van het vaderland / Patria)"
+    },
+    {
+     "dag": "Do",
+     "text": "§ 27–29 afronden"
+    },
+    {
+     "dag": "Do",
+     "text": "Synthese Catilinario's"
+    },
+    {
+     "dag": "Vr",
+     "text": "Vergelijking met Pro Archia → In Catilinam I afgerond"
+    }
+   ]
+  },
+  {
+   "wk": 2,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Ballingschap, Clodius en Piso | Start aanval (§ 1–3)"
+    }
+   ]
+  },
+  {
+   "wk": 3,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Piso's consulaat vergeleken met dat van Cicero (§ 14–17)"
+    }
+   ]
+  },
+  {
+   "wk": 4,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets ongelezen tekst (in de les; geen vaste stof)"
+    },
+    {
+     "dag": "Les",
+     "text": "Piso als 'filosoof' / verkeerd Epicurisme (§ 68–71)"
+    }
+   ]
+  },
+  {
+   "wk": 5,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Piso's kritiek op Cicero's poëzie (\"Cedant arma togae\") (§ 72–75)"
+    }
+   ]
+  },
+  {
+   "wk": 6,
+   "block": 4,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Afronding Tekst 3 & analyse politieke stijl"
+    }
+   ]
+  },
+  {
+   "wk": 7,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Dialoogvorm: Crassus & Antonius (Boek I § 137–140)"
+    }
+   ]
+  },
+  {
+   "wk": 9,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "De 5 taken van de redenaar (§ 141–145)"
+    }
+   ]
+  },
+  {
+   "wk": 10,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Brede algemene ontwikkeling (humanitas) vs. trucjes (§ 146–150)"
+    }
+   ]
+  },
+  {
+   "wk": 11,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets achtergronden (in de les)"
+    },
+    {
+     "dag": "Les",
+     "text": "Theorie gekoppeld aan de praktijk (§ 151–159)"
+    }
+   ]
+  },
+  {
+   "wk": 12,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Volledige afronding pensum (100%) & voorbereiding toetsweek"
+    }
+   ]
+  },
+  {
+   "wk": 13,
+   "block": 5,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Volledige afronding pensum (100%) & voorbereiding toetsweek"
+    }
+   ]
+  },
+  {
+   "wk": 14,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Oefenen met authentieke CE-examens en vertaalopgaven"
+    }
+   ]
+  },
+  {
+   "wk": 15,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Oefenen met authentieke CE-examens en vertaalopgaven"
+    }
+   ]
+  },
+  {
+   "wk": 16,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Overzicht retorische stijlfiguren, syntaxis & cultuurhistorische context"
+    }
+   ]
+  },
+  {
+   "wk": 17,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Proefexamen onder examentijd en laatste puntjes op de i"
+    }
+   ]
+  },
+  {
+   "wk": 18,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Les",
+     "text": "Proefexamen onder examentijd en laatste puntjes op de i"
+    }
+   ]
+  },
+  {
+   "wk": 20,
+   "block": 6,
+   "items": [
+    {
+     "dag": "Toets",
+     "text": "Toets gelezen tekst SE 2"
+    }
+   ]
+  },
+  {
    "wk": 36,
    "block": 1,
    "items": [
@@ -284,206 +484,6 @@
     {
      "dag": "Toets",
      "text": "Toets gelezen tekst SE 1 — Pro Archia Poeta + In Catilinam I § 1–13"
-    }
-   ]
-  },
-  {
-   "wk": 1,
-   "block": 3,
-   "items": [
-    {
-     "dag": "Ma",
-     "text": "§ 27–29 (personificatie van het vaderland / Patria)"
-    },
-    {
-     "dag": "Do",
-     "text": "§ 27–29 afronden"
-    },
-    {
-     "dag": "Do",
-     "text": "Synthese Catilinario's"
-    },
-    {
-     "dag": "Vr",
-     "text": "Vergelijking met Pro Archia → In Catilinam I afgerond"
-    }
-   ]
-  },
-  {
-   "wk": 2,
-   "block": 4,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Ballingschap, Clodius en Piso | Start aanval (§ 1–3)"
-    }
-   ]
-  },
-  {
-   "wk": 3,
-   "block": 4,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Piso's consulaat vergeleken met dat van Cicero (§ 14–17)"
-    }
-   ]
-  },
-  {
-   "wk": 4,
-   "block": 4,
-   "items": [
-    {
-     "dag": "Toets",
-     "text": "Toets ongelezen tekst (in de les; geen vaste stof)"
-    },
-    {
-     "dag": "Les",
-     "text": "Piso als 'filosoof' / verkeerd Epicurisme (§ 68–71)"
-    }
-   ]
-  },
-  {
-   "wk": 5,
-   "block": 4,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Piso's kritiek op Cicero's poëzie (\"Cedant arma togae\") (§ 72–75)"
-    }
-   ]
-  },
-  {
-   "wk": 6,
-   "block": 4,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Afronding Tekst 3 & analyse politieke stijl"
-    }
-   ]
-  },
-  {
-   "wk": 7,
-   "block": 5,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Dialoogvorm: Crassus & Antonius (Boek I § 137–140)"
-    }
-   ]
-  },
-  {
-   "wk": 9,
-   "block": 5,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "De 5 taken van de redenaar (§ 141–145)"
-    }
-   ]
-  },
-  {
-   "wk": 10,
-   "block": 5,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Brede algemene ontwikkeling (humanitas) vs. trucjes (§ 146–150)"
-    }
-   ]
-  },
-  {
-   "wk": 11,
-   "block": 5,
-   "items": [
-    {
-     "dag": "Toets",
-     "text": "Toets achtergronden (in de les)"
-    },
-    {
-     "dag": "Les",
-     "text": "Theorie gekoppeld aan de praktijk (§ 151–159)"
-    }
-   ]
-  },
-  {
-   "wk": 12,
-   "block": 5,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Volledige afronding pensum (100%) & voorbereiding toetsweek"
-    }
-   ]
-  },
-  {
-   "wk": 13,
-   "block": 5,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Volledige afronding pensum (100%) & voorbereiding toetsweek"
-    }
-   ]
-  },
-  {
-   "wk": 14,
-   "block": 6,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Oefenen met authentieke CE-examens en vertaalopgaven"
-    }
-   ]
-  },
-  {
-   "wk": 15,
-   "block": 6,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Oefenen met authentieke CE-examens en vertaalopgaven"
-    }
-   ]
-  },
-  {
-   "wk": 16,
-   "block": 6,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Overzicht retorische stijlfiguren, syntaxis & cultuurhistorische context"
-    }
-   ]
-  },
-  {
-   "wk": 17,
-   "block": 6,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Proefexamen onder examentijd en laatste puntjes op de i"
-    }
-   ]
-  },
-  {
-   "wk": 18,
-   "block": 6,
-   "items": [
-    {
-     "dag": "Les",
-     "text": "Proefexamen onder examentijd en laatste puntjes op de i"
-    }
-   ]
-  },
-  {
-   "wk": 20,
-   "block": 6,
-   "items": [
-    {
-     "dag": "Toets",
-     "text": "Toets gelezen tekst SE 2"
     }
    ]
   }
